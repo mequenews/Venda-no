@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>InfoVenda Pro</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+header{
+background:#111827;
+padding:20px;
+text-align:center;
+box-shadow:0 0 10px #000;
+}
+
+header h1{
+font-size:35px;
+color:#00ff99;
+}
+
+nav{
+display:flex;
+justify-content:center;
+gap:20px;
+padding:15px;
+background:#1e293b;
+flex-wrap:wrap;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+padding:50px 20px;
+text-align:center;
+}
+
+.hero h2{
+font-size:40px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:18px;
+color:#cbd5e1;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:15px 30px;
+background:#00ff99;
+color:black;
+font-weight:bold;
+border-radius:10px;
+text-decoration:none;
+}
+
+.container{
+padding:30px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:#1e293b;
+padding:20px;
+border-radius:15px;
+box-shadow:0 0 10px rgba(0,0,0,0.5);
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+height:180px;
+object-fit:cover;
+}
+
+.card h3{
+margin-top:15px;
+}
+
+.price{
+color:#00ff99;
+font-size:22px;
+margin:10px 0;
+}
+
+.buy{
+background:#00ff99;
+padding:12px;
+display:block;
+text-align:center;
+border-radius:10px;
+text-decoration:none;
+color:black;
+font-weight:bold;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:30px;
+font-size:35px;
+}
+
+.form-box{
+background:#1e293b;
+padding:30px;
+border-radius:15px;
+max-width:500px;
+margin:auto;
+}
+
+.form-box input{
+width:100%;
+padding:15px;
+margin:10px 0;
+border:none;
+border-radius:10px;
+}
+
+.form-box button{
+width:100%;
+padding:15px;
+background:#00ff99;
+border:none;
+font-size:18px;
+font-weight:bold;
+border-radius:10px;
+cursor:pointer;
+}
+
+.payment{
+display:flex;
+justify-content:center;
+gap:20px;
+margin-top:20px;
+flex-wrap:wrap;
+}
+
+.pay{
+background:#111827;
+padding:20px;
+border-radius:15px;
+width:200px;
+text-align:center;
+}
+
+.rewards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:20px;
+margin-top:30px;
+}
+
+.reward{
+background:#111827;
+padding:20px;
+border-radius:15px;
+text-align:center;
+}
+
+footer{
+background:#111827;
+padding:20px;
+text-align:center;
+margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>InfoVenda Pro</h1>
+<p>Venda Ebooks, Cursos e Infoprodutos</p>
+</header>
+
+<nav>
+<a href="#">Início</a>
+<a href="#">Produtos</a>
+<a href="#">Afiliados</a>
+<a href="#">Cadastrar</a>
+<a href="#">Login</a>
+</nav>
+
+<section class="hero">
+<h2>Ganhe Dinheiro Vendendo Online</h2>
+<p>Cadastre seus produtos digitais e venda para milhares de pessoas.</p>
+<a href="#" class="btn">Começar Agora</a>
+</section>
+
+<section class="container">
+<h2 class="section-title">Produtos em Destaque</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop">
+<h3>Curso de Marketing Digital</h3>
+<p>Aprenda vender todos os dias.</p>
+<div class="price">1500MT</div>
+<a href="#" class="buy">Comprar</a>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200&auto=format&fit=crop">
+<h3>Ebook Emagrecimento</h3>
+<p>Perca peso rapidamente.</p>
+<div class="price">900MT</div>
+<a href="#" class="buy">Comprar</a>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop">
+<h3>Curso Programação</h3>
+<p>Aprenda HTML, CSS e JavaScript.</p>
+<div class="price">2500MT</div>
+<a href="#" class="buy">Comprar</a>
+</div>
+
+</div>
+</section>
+
+<section class="container">
+<h2 class="section-title">Sistema de Login</h2>
+
+<div class="form-box">
+
+<input type="text" placeholder="Número de telefone">
+<input type="email" placeholder="Email">
+<input type="password" placeholder="Palavra-passe">
+
+<button>Entrar</button>
+
+</div>
+</section>
+
+<section class="container">
+<h2 class="section-title">Métodos de Pagamento</h2>
+
+<div class="payment">
+
+<div class="pay">
+<h3>M-Pesa</h3>
+<p>Pagamento rápido e seguro.</p>
+</div>
+
+<div class="pay">
+<h3>Movitel Money</h3>
+<p>Receba pagamentos facilmente.</p>
+</div>
+
+</div>
+</section>
+
+<section class="container">
+<h2 class="section-title">Programa de Premiação</h2>
+
+<div class="rewards">
+
+<div class="reward">
+<h3>50K</h3>
+<p>Bónus Especial</p>
+</div>
+
+<div class="reward">
+<h3>100K</h3>
+<p>Conta Premium</p>
+</div>
+
+<div class="reward">
+<h3>300K</h3>
+<p>Prémio VIP</p>
+</div>
+
+<div class="reward">
+<h3>500K</h3>
+<p>Super Afiliado</p>
+</div>
+
+<div class="reward">
+<h3>750K</h3>
+<p>Troféu Digital</p>
+</div>
+
+<div class="reward">
+<h3>1M</h3>
+<p>Prémio Máximo</p>
+</div>
+
+</div>
+</section>
+
+<section class="container">
+<h2 class="section-title">Área de Afiliados</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Ganhe Comissão</h3>
+<p>Promova produtos de outras pessoas e receba dinheiro por cada venda.</p>
+</div>
+
+<div class="card">
+<h3>Cadastre Seu Produto</h3>
+<p>Venda ebooks, cursos e mentorias facilmente.</p>
+</div>
+
+<div class="card">
+<h3>Dashboard</h3>
+<p>Veja vendas, preços, afiliados e lucros em tempo real.</p>
+</div>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 InfoVenda Pro - Desenvolvido por Meque News</p>
+</footer>
+
+</body>
+</html>
